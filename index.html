@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zamonaviy 5 bo‘limli Sayt</title>
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./js/main.js">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="logo" aria-hidden="true"></span> <span>NextWave</span></div>
+      <nav>
+        <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">☰</button>
+        <ul id="menu">
+          <li><a href="#hero" class="navlink active">Bosh sahifa</a></li>
+          <li><a href="#about" class="navlink">Haqimizda</a></li>
+          <li><a href="#services" class="navlink">Xizmatlar</a></li>
+          <li><a href="#projects" class="navlink">Loyihalar</a></li>
+          <li><a href="#contact" class="navlink">Bog‘lanish</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">Taklif so‘rash →</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero container">
+    <div class="grid-hero">
+      <div>
+        <span class="chip">⚡️ Zamonaviy veb yechimlar</span>
+        <h1 class="title">Brendingiz uchun tezkor va nafis 
+          <span class="grad-text">veb-sayt</span>
+        </h1>
+        <p class="subtitle">Biz dizayn, front-end va mikro-interfeyslar orqali biznesingizga qiymat qo‘shamiz.</p>
+        <div class="hero-cards">
+          <div class="card reveal"><span class="badge">🚀 Tezkor</span><h3>Yuqori unum</h3><p>Yengil kod.</p></div>
+          <div class="card reveal"><span class="badge badge-blue">✨ Estetika</span><h3>Minimal dizayn</h3><p>Gradientlar.</p></div>
+          <div class="card reveal"><span class="badge badge-red">🔒 Xavfsiz</span><h3>Eng yaxshi amaliyotlar</h3><p>Semantik HTML.</p></div>
+          <div class="card reveal"><span class="badge">📱 Responsiv</span><h3>Har qanday ekran</h3><p>Mobilga mos.</p></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- Haqimizda -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Haqimizda</h2>
+        <p class="section-desc">Missiyamiz — murakkabni sodda qilish.</p>
+      </div>
+      <div class="about-grid">
+        <div class="panel reveal">
+          <h3>Nega aynan biz?</h3>
+          <p>10+ yillik tajriba, o‘nlab muvaffaqiyatli loyihalar.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat reveal"><h3>120+</h3><p>Tugallangan ishlar</p></div>
+          <div class="stat reveal"><h3>45%</h3><p>Konversiya o‘sishi</p></div>
+          <div class="stat reveal"><h3>24/7</h3><p>Qo‘llab-quvvatlash</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Xizmatlar -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Xizmatlar</h2>
+      </div>
+      <div class="services">
+        <div class="service reveal"><h4>UI/UX Dizayn</h4></div>
+        <div class="service reveal"><h4>Front-end Dasturlash</h4></div>
+        <div class="service reveal"><h4>Integratsiya & Deploy</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loyihalar -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Loyihalar</h2>
+      </div>
+      <div class="projects">
+       <img src="./emagis/1.jpg" alt="Loyiha 1">
+       <img src="./emagis/2.jpg" alt="Loyiha 2">
+       <img src="./emagis/images.jpg    " alt="Loyiha 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- Bog‘lanish -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Bog‘lanish</h2>
+      </div>
+      <form class="panel form reveal" id="contactForm">
+        <input type="text" name="name" placeholder="Ismingiz" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="5" placeholder="Xabaringiz" required></textarea>
+        <button class="cta" type="submit">Yuborish</button>
+        <p id="formMsg" class="hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© <span id="year"></span> NextWave Studio</div>
+  </footer>
+
+  <a id="toTop" class="pill" href="#hero">⬆️ Tepaga</a>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
